@@ -14,7 +14,35 @@ C#은 포인터를 사용하지 않는다. (사용할 수 있는 여지는 존�
 실행과정
 소스 -> 컴파일 -> 어셈블리(IL, .exe/.dll) -> CLR -> 실행
 
-Data Type
+## print (WriteLine)
+
+```
+using System;
+
+namespace ConsoleApp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            /*
+            Console.WriteLine("Hello World!");
+            Console.WriteLine("{0} {1}", 3.14f, 12);
+            Console.WriteLine("{0} + {1} = {2}", 1, 2, 1 + 2);
+            */
+            // C = Korean Won, P = Percentage X = HEx
+            Console.WriteLine("{0:C} {1:P} {0:X}", 123, 123.45);
+        }
+    }
+}
+
+```
+
+## Keyword 
+총 32가지 (c++과 유사)
+
+## Data Type
+
 c#에 모든 데이터형은 데이터형 객체로 파생된 객체이다. 
 bool(1byte) : System.Boolean - true/false를 대신한 0과 그 이외값등으로 사용하면 안된다.
 char(2byte) : System.Char - 키보드에 있는 문자들에 대해서는 ASCII 나 Unicode나 동일한 값을 가진다.
@@ -30,7 +58,3 @@ float(4b) : System.Single
 double (8b) : System.Double
 decimal (16b) : System.Decimal
 string : System.String - c에서 사용하던 배열과 동적배열을 위한 포인터를 대체한다.
-
-*
-
-
