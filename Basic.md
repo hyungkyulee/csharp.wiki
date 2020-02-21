@@ -58,3 +58,31 @@ float(4b) : System.Single
 double (8b) : System.Double
 decimal (16b) : System.Decimal
 string : System.String - c에서 사용하던 배열과 동적배열을 위한 포인터를 대체한다.
+
+String을 통하여 문자열 표현
+c/c++ 와 달리 끝에 null 문자를 고려해줄 필요없다.
+strcmp대신 ==로 비교 가능
+주소/경로 표현방법 두가지 가능
+ - string url = @"c:\temp\test"
+ - string url = "c:\\temp\\test"
+```
+static void Main(string[] args)
+        {
+            string str1 = "Hello";
+            string str2 = "World";
+            string str3 = str1 + str2;
+            string str4 = "program" + "ming";
+
+            Console.WriteLine("{0} {1}", str3, str4);
+            Console.WriteLine(str3[4]);
+
+            if(str3 == "HelloWorld")
+            {
+                Console.WriteLine("OK");
+            }
+            else
+            {
+                Console.WriteLine("error");
+            }
+         }
+```
