@@ -66,12 +66,13 @@ strcmp대신 ==로 비교 가능
  - string url = @"c:\temp\test"
  - string url = "c:\\temp\\test"
 ```
-static void Main(string[] args)
+        static void Main(string[] args)
         {
             string str1 = "Hello";
             string str2 = "World";
             string str3 = str1 + str2;
             string str4 = "program" + "ming";
+            string str5 = @"c:\temp\test";
 
             Console.WriteLine("{0} {1}", str3, str4);
             Console.WriteLine(str3[4]);
@@ -84,6 +85,8 @@ static void Main(string[] args)
             {
                 Console.WriteLine("error");
             }
+
             Console.WriteLine("str length = {0}", str3.Length);
-         }
+            Console.WriteLine("url = {0}", str5);
+        }
 ```
