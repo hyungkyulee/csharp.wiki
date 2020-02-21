@@ -84,5 +84,6 @@ static void Main(string[] args)
             {
                 Console.WriteLine("error");
             }
+            Console.WriteLine("str length = {0}", str3.Length);
          }
 ```
