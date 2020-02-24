@@ -90,3 +90,41 @@ strcmp대신 ==로 비교 가능
             Console.WriteLine("url = {0}", str5);
         }
 ```
+
+var 형 데이터
+
+- 암시적 데이터형으로 초기화 하지 않고 선언가능
+- null이나 클래스에 멤버로 사용 x
+- 선언하면서 초기화 안됨
+
+nullable 형
+null을 허용하지 않는 데이터형이 null값을 허용
+data type에 ?를 붙여서 null을 허용토록 할수 있다. 
+ex) int? num; 
+```
+static void Main(string[] args)
+        {
+            int? Num1 = null;
+            if (Num1.HasValue)
+                Console.WriteLine("Has a value");
+            else
+                Console.WriteLine("Value of Null");
+
+            Console.WriteLine("null: {0}", Num1);
+        }
+```
+```
+Value of Null
+null:
+C:\_dev\_dotnet\ConsoleApp\ConsoleApp\bin\Debug\netcoreapp3.1\ConsoleApp.exe (process 15056) exited with code 0.
+Press any key to close this window . . .
+```
+
+## 변환
+
+ToString () - 문자형으로 변환, 문자로 잘라서 사용하고 싶을때
+기본데이터형.Parse() - 문자형을 다시 데이터 형으로 변환
+Convert.ToInt32(), 
+Convert.ToSingle() - float 형으로 전환
+Convert.ToXXX()
+(* Convert 는 클래스에서 온 Method)
