@@ -1,3 +1,15 @@
+```csharp
+namespace ExpressionEvaluator.Constants
+{
+    public class OpSymbols
+    {
+        public const char Add = '+';
+        public const char Substract = '-';
+        public const char StartBracket = '(';
+        public const char EndBracket = ')';
+    }
+}
+
 namespace ExpressionEvaluator.Constants
 {
     public enum TokenType
@@ -7,7 +19,9 @@ namespace ExpressionEvaluator.Constants
         Bracket
     }
 }
+```
 
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -110,3 +124,4 @@ namespace ExpressionEvaluator
         
     }
 }
+```
